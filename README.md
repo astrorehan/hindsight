@@ -15,15 +15,16 @@ Hindsight is an Android app for the Solana Seeker. It is a 10-second trading jou
 
 > Two traders can both make +40% on the same token and get different report cards. That is the point.
 
-<!-- fill before submission -->
 - **Demo video (≤ 3 min):** https://youtu.be/FkU3yDEIy0o
 - **APK:** [hindsight-1.0.0.apk](https://github.com/astrorehan/hindsight/releases/download/v1.0.0/hindsight-1.0.0.apk) (Android 7+, arm64-v8a + x86_64, [release page](https://github.com/astrorehan/hindsight/releases/tag/v1.0.0))
 - **Proof page example:** [a 15-minute paper thesis on $BEAT, sealed on devnet and graded "Bad beat"](https://hindsight.astro.ai.id/v/2qauHm9TMsv6uCjsPzLrt1cPB4TwdbfamZhea2SE1GELiniPoRBjqJcb3eM1RCY8ujDh6PrbPmGDNSBRRWvQTJWn#t=eyJ2IjoxLCJpZCI6ImQ3ODI3NDk0NzE2ZDZhMmMwY2ZhODQyYiIsIm93bmVyIjoiQ0FSZ05OWFRES0VrMk5CcXo1WkpEN0d1anplOE1RRFRRUUN0UHRnd01hNjYiLCJ0cmFkaW5nQWRkcmVzcyI6bnVsbCwibW9kZSI6InBhcGVyIiwibWludCI6IjN5RWFpaURYekFzdlNrRXBva3NNSDZVUE1ob015bTFid0RUZnF5ZDRwdW1wIiwiY3JlYXRlZEF0IjoiMjAyNi0xMi0xMlQxODo0Nzo0Ni4zMDFaIiwiZW50cnkiOnsidGltZSI6IjIwMjYtMTItMTJUMTg6NDc6NDUuMDY0WiIsInByaWNlVXNkIjowLjAwMTUxMzI5NDAxNSwic291cmNlIjoic25hcHNob3QiLCJ0eEhhc2giOm51bGx9LCJyZWFzb25zIjpbInRyZW5kaW5nIiwibW9tZW50dW0iLCJsaXF1aWRpdHlfc29saWQiXSwiY29udmljdGlvbiI6NCwidGFyZ2V0UGN0Ijo1MCwic3RvcFBjdCI6MjUsImhvcml6b24iOiIxNW0iLCJub3RlIjoiIiwic25hcHNob3QiOnsidiI6MSwidGFrZW5BdCI6IjIwMjYtMTItMTJUMTg6NDc6NDUuMDY0WiIsIm1pbnQiOiIzeUVhaWlEWHpBc3ZTa0Vwb2tzTUg2VVBNaG9NeW0xYndEVGZxeWQ0cHVtcCIsInN5bWJvbCI6IkJFQVQiLCJuYW1lIjoiSGVhcnRiZWF0IiwiaW1hZ2UiOiJodHRwczovL2Fzc2V0cy5nZWNrb3Rlcm1pbmFsLmNvbS95ZGNjZzM3Y2hyZmJ4MDAzNWNzcWkxbXNmc3NkIiwicHJpY2VVc2QiOjAuMDAxNTEzMjk0MDE1LCJmZHZVc2QiOjE0Mjg5NjguNjg0NTc2NjIsIm1hcmtldENhcFVzZCI6bnVsbCwibGlxdWlkaXR5VXNkIjoxMDUxMTQuNTI4LCJ2b2x1bWUyNGhVc2QiOjExMzM3NzI3LjU3NDA3NzEsInByaWNlQ2hhbmdlUGN0Ijp7Im01IjotMy4zNywiaDEiOi0xMi4zNCwiaDYiOjg1LjgyLCJoMjQiOjU4MjkuNzd9LCJwb29sIjp7ImFkZHJlc3MiOiIxMnkyMk5yV0trRU03ZXZtczU5eHI4VkZjQm9MdTFhcXNwbXR2NzdEUVh2MiIsImRleCI6InB1bXBzd2FwIiwiY3JlYXRlZEF0IjoiMjAyNi0xMi0xMlQwNToxNToxN1oiLCJhZ2VIb3VycyI6MTMuNTR9LCJ0eG5zMWgiOnsiYnV5cyI6NDE3NSwic2VsbHMiOjMwOTQsImJ1eWVycyI6NzU0LCJzZWxsZXJzIjo2NzR9LCJob2xkZXJzIjp7ImNvdW50Ijo2MTIxLCJ0b3AxMFBjdCI6MjAuNjIwM30sImd0U2NvcmUiOjgwLjgsIm1pbnRBdXRob3JpdHkiOiJubyIsImZyZWV6ZUF1dGhvcml0eSI6Im5vIiwiZGV2SG9sZGluZ1BjdCI6MCwiY2F0ZWdvcmllcyI6WyJQdW1wIEZ1biJdLCJ0cmVuZGluZ1JhbmsiOjF9LCJzeW1ib2wiOiJCRUFUIn0). It opens in any browser and checks the seal against Solana directly.
 - **API:** https://hindsight.astro.ai.id (landing, privacy, terms)
 
-| Onboarding | Report card | Thesis | Graded |
+| Journal | Report card | Insights | Profile |
 |---|---|---|---|
-| _screenshot_ | _screenshot_ | _screenshot_ | _screenshot_ |
+| ![Journal: unlogged buys from the demo wallet and graded theses](docs/screenshots/journal.png) | ![Report card: 30-day realized P&L, win rate and what stood out](docs/screenshots/report-card.png) | ![Insights: Skill, Luck, Bad beat and Mistake, plus win rate by reason](docs/screenshots/insights.png) | ![Profile: signing wallet on Solana devnet, Seeker checks and trading address](docs/screenshots/profile.png) |
+
+_Screenshots from the Android emulator (MuMu) with Fake Wallet and the public demo wallet. All grades are real._
 
 ## Try it in 2 minutes
 
