@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180">
+  <defs>
+    <linearGradient id="coat" x1="25%" y1="0%" x2="65%" y2="100%">
+      <stop offset="0" data-token="coatLight" stop-color="#FBD995"/><stop offset=".38" data-token="coat" stop-color="#F3A354"/><stop offset="1" data-token="coatShade" stop-color="#B95225"/>
+    </linearGradient>
+    <linearGradient id="mask" x1="0%" y1="0%" x2="30%" y2="100%">
+      <stop offset="0" data-token="maskLight" stop-color="#40372B"/><stop offset="1" data-token="maskShade" stop-color="#171917"/>
+    </linearGradient>
+  </defs>
+  <path data-token="feet" fill="#FFB751" d="M55 148Q50 162 62 160Q69 164 74 158Q83 156 76 148ZM104 148Q98 159 109 159Q117 164 121 159Q132 160 125 148Z"/>
+  <path data-token="wings" fill="#913F1F" d="M44 83Q10 86 8 135Q24 133 44 114ZM136 83Q170 86 172 135Q156 133 136 114Z"/>
+  <path fill="url(#coat)" d="M27 64Q17 45 24 15Q26 8 32 13L64 31Q89 23 116 31L148 13Q154 8 156 15Q163 45 153 64C177 123 141 154 90 154C39 154 3 123 27 64Z"/>
+  <path data-token="ear" fill="#D96C35" d="M33 27L55 39L35 54Q30 44 33 27ZM147 27L125 39L145 54Q150 44 147 27Z"/>
+  <path data-token="belly" fill="#FCCA86" d="M41 117Q90 130 139 117Q132 149 90 151Q48 149 41 117Z"/>
+  <path d="M67 132L73 136L79 132M101 132L107 136L113 132M84 141L90 145L96 141" fill="none" data-token="feathers" stroke="#DE803D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path fill="url(#mask)" d="M90 54C60 30 25 49 26 82C26 110 52 126 80 118L90 125L100 118C128 126 154 110 154 82C155 49 120 30 90 54Z"/>
+  <path d="M90 32Q92 41 100 42Q92 44 90 52Q88 44 80 42Q88 41 90 32" data-token="star" fill="#FFF4D6"/>
+  <path data-token="beak" fill="#FFA233" d="M80 100Q90 91 100 100L93 110Q90 114 87 110Z"/>
+  <path d="M44 104L52 106M136 104L128 106" fill="none" data-token="cheeks" stroke="#FF8763" stroke-width="5" stroke-linecap="round"/>
+  <g id="eyes">
+    <circle cx="62" cy="78" r="24" data-token="eyes" fill="#FFF2D9"/>
+    <circle cx="118" cy="78" r="24" data-token="eyes" fill="#FFF2D9"/>
+    <circle cx="66" cy="77" r="15" data-token="bg" fill="#0D0F10"/>
+    <circle cx="114" cy="77" r="15" data-token="bg" fill="#0D0F10"/>
+    <path data-token="glint" fill="#FFFDF6" d="M70 63Q71 70 78 71Q71 72 70 79Q69 72 62 71Q69 70 70 63ZM118 63Q119 70 126 71Q119 72 118 79Q117 72 110 71Q117 70 118 63Z"/>
+  </g>
+</svg>

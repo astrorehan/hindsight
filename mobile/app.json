@@ -1,0 +1,83 @@
+{
+  "expo": {
+    "name": "Hindsight",
+    "slug": "hindsight",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "hindsight",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0D0F10",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "id.ai.astro.hindsight"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0D0F10",
+        "foregroundImage": "./assets/images/android-icon-foreground.png",
+        "backgroundImage": "./assets/images/android-icon-background.png",
+        "monochromeImage": "./assets/images/android-icon-monochrome.png"
+      },
+      "blockedPermissions": [
+        "android.permission.SYSTEM_ALERT_WINDOW",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "com.google.android.c2dm.permission.RECEIVE"
+      ],
+      "predictiveBackGestureEnabled": false,
+      "package": "id.ai.astro.hindsight",
+      "versionCode": 9
+    },
+    "web": {
+      "output": "single",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-dev-client",
+        {
+          "showMenuAtLaunch": false,
+          "skipOnboarding": true
+        }
+      ],
+      "expo-font",
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 160,
+          "resizeMode": "contain",
+          "backgroundColor": "#0D0F10",
+          "dark": {
+            "backgroundColor": "#0D0F10"
+          }
+        }
+      ],
+      "expo-web-browser",
+      [
+        "expo-notifications",
+        {
+          "color": "#E7BE7C",
+          "icon": "./assets/images/notification-icon.png"
+        }
+      ]
+    ],
+    "experiments": {
+      "reactCompiler": true,
+      "typedRoutes": false
+    },
+    "owner": "astrorehan",
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "aa083cec-5501-41f5-bcd9-6d483a0e125e"
+      }
+    }
+  }
+}

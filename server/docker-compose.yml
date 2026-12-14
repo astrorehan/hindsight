@@ -1,0 +1,23 @@
+# Runs the API on the shared `web` network so Caddy can reverse-proxy hindsight.astro.ai.id to it.
+#   docker compose -f server/docker-compose.yml up -d --build
+services:
+  hindsight-api:
+    container_name: hindsight-api
+    build:
+      context: ..
+      dockerfile: server/Dockerfile
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      FEE_PAYER_KEYPAIR_PATH: /run/secrets/fee-payer.json
+    volumes:
+      # Fee payer keypair. For mainnet set FEE_PAYER_FILE (in server/.env) to a separate, funded keypair.
+      - ${FEE_PAYER_FILE:-../.secrets/fee-payer-devnet.json}:/run/secrets/fee-payer.json:ro
+    networks: [web]
+    mem_limit: 256m
+    logging:
+      driver: json-file
+      options: { max-size: '5m', max-file: '2' }
+networks:
+  web:
+    external: true

@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+node_modules/
+*.keystore
+credentials.json
+.secrets/
+
+# internal planning notes (Indonesian), not part of the public repo
+PREP.md
+
+# web-preview screenshots for reference (README should use real Android screenshots)
+docs/preview-web/
+
+# demo-video recording guide and raw clips (local only)
+video/

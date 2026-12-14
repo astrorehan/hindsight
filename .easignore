@@ -1,0 +1,39 @@
+# Archive uploaded to EAS Build. eas-cli uses the repository root as the archive root,
+# so this file (not mobile/.easignore) decides what leaves the machine.
+# The app only needs mobile/ (shared/ is synced into mobile/shared). Secrets never go up.
+
+# not needed for the Android build
+/server/
+/PREP.md
+
+# secrets
+/.secrets/
+.env
+.env.*
+!.env.example
+credentials.json
+*.keystore
+*.jks
+*.p8
+*.p12
+*.key
+*.pem
+*.mobileprovision
+
+# generated / local
+node_modules/
+.expo/
+dist/
+web-build/
+coverage/
+expo-env.d.ts
+mobile/ios/
+mobile/android/
+.kotlin/
+*.orig.*
+*.tsbuildinfo
+.metro-health-check*
+npm-debug.*
+.DS_Store
+/docs/
+/.github/
