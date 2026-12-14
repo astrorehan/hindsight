@@ -37,7 +37,11 @@ export function landingPage(): string {
       <div class="intro"><div class="kicker">A trading journal for Solana</div>
       <h1>Was it skill<br><span>or luck?</span></h1>
       <p>Seal why you bought before the market moves. Hindsight checks your call against CoinGecko data to see what you got right.</p>
-      <div class="actions">${action}<a class="btn secondary" href="#how">How it works ${icon('M12 4v16m-7-7 7 7 7-7')}</a></div>
+      <div class="actions">${action}${
+        config.videoUrl
+          ? `<a class="btn secondary" href="${config.videoUrl}" target="_blank" rel="noopener">Watch the demo ${icon('M9 5l10 7-10 7Z')}</a>`
+          : `<a class="btn secondary" href="#how">How it works ${icon('M12 4v16m-7-7 7 7 7-7')}</a>`
+      }</div>
       </div>
       ${phone}
     </div></section>

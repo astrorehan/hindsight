@@ -32,6 +32,7 @@ export const config = {
   siwsDomain: process.env.SIWS_DOMAIN ?? 'hindsight.astro.ai.id',
   apkUrl: process.env.APK_URL ?? '',
   repoUrl: process.env.REPO_URL ?? '',
+  videoUrl: process.env.VIDEO_URL ?? '',
   corsOrigins: (process.env.CORS_ORIGINS ?? 'http://localhost:8081,http://localhost:19006,http://127.0.0.1:8081')
     .split(',')
     .map((s) => s.trim())
